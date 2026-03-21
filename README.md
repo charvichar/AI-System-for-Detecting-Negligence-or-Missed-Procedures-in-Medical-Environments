@@ -1,6 +1,6 @@
 # AI System for Detecting Negligence in Medical Environments
 
-> \*\*Enhancing Patient Safety through Real-Time Surveillance by Leveraging Computer Vision and Machine Learning to Detect Procedural Lapses\*\*
+> Enhancing Patient Safety through Real-Time Surveillance by Leveraging Computer Vision and Machine Learning to Detect Procedural Lapses
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)](https://jupyter.org/)
